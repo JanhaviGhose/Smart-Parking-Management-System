@@ -15,7 +15,7 @@
 static const FeeRule_t FEE_RULES[PLACE_TYPE_COUNT] =
 {
     /* Mall: cheap long stays so people shop longer */
-    { 15, 2, { 20, 40 }, { 10, 20 }, {  80, 200 }, 12 },
+    { 15, 2, { 20, 50 }, { 10, 20 }, {  80, 200 }, 12 },
     /* Supermarket: short free time, price rises fast */
     { 30, 1, { 10, 30 }, { 20, 50 }, { 150, 400 },  4 },
     /* Office: fair visitor rate, flag all-day parking */
